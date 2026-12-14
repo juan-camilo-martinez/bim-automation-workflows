@@ -1,8 +1,10 @@
 # BIM automation workflows
 
-These are BIM and construction automation workflows I designed and built in 2026. They cover Revit automation driven by an AI agent, PDF to CAD conversion, IFC reading inside AI assistants, field damage assessment after an earthquake, a reconstruction proposal pipeline, repair budget reconciliation, and WBS templates for a construction project.
+These are BIM and construction automation workflows I designed and built in 2026. They cover batch Revit automation, PDF to CAD conversion, IFC reading inside AI assistants, field damage assessment after an earthquake, a reconstruction proposal pipeline, repair budget reconciliation, and WBS templates for a construction project.
 
 Each file is a write-up: the context, a diagram of the workflow, the decisions I made and why, the numbers I verified, and what broke along the way. A few short code excerpts are my own. There are no client models, drawings or data in this repository.
+
+Not every workflow here uses AI. Where the steps are fixed, it runs as a plain automation; an AI model or agent comes in only where a document or model has to be read or judged.
 
 I'm Juan Camilo Martínez, a freelance automation engineer in Colombia. I work with Revit, IFC, CAD and the spreadsheets that construction projects actually run on.
 
