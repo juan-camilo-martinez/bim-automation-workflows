@@ -4,7 +4,7 @@ These are BIM automation workflows for AEC (architecture, engineering and constr
 
 Each file is a write-up: the context, a diagram of the workflow, the decisions I made and why, the numbers I verified, and what broke along the way. A few short code excerpts are my own. There are no client models, drawings or data in this repository.
 
-Not every workflow here uses AI. Where the steps are fixed, it runs as a plain automation; an AI model or agent comes in only where a document or model has to be read or judged.
+Each workflow is built as end-to-end automation. I place AI where my experience shows it adds the most value and where each client's requirements call for it.
 
 I'm Juan Camilo Martínez, a freelance automation engineer in Colombia. I work with Revit, IFC, CAD and the spreadsheets that construction projects actually run on.
 
