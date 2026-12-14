@@ -1,4 +1,4 @@
-# 07 · WBS, budget, schedule and S-curve templates for a construction project
+# 07 · Project controls templates: WBS, cost estimate, schedule and S-curve (4D/5D)
 
 ## Context
 

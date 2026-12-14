@@ -1,4 +1,4 @@
-# 02 · PDF plans to layered, metre-accurate DXF and DWG
+# 02 · PDF-to-CAD drawing digitization: layered, to-scale DWG and DXF for as-built documentation
 
 ## Context
 

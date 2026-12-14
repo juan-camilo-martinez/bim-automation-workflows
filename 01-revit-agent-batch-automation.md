@@ -1,4 +1,4 @@
-# 01 · Revit batch automation driven by an AI agent
+# 01 · Revit API add-ins for model QA/QC, massing studies and IFC exports, run in batch by an AI agent
 
 ## Context
 

@@ -1,4 +1,4 @@
-# 05 · Revit and IFC models inside a team's AI agents and knowledge base
+# 05 · openBIM data extraction: model-based quantity takeoff from IFC inside a team's AI assistants
 
 ## Context
 

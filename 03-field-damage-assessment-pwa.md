@@ -1,4 +1,4 @@
-# 03 · Offline field app for rapid building-damage assessment
+# 03 · Post-earthquake rapid damage assessment: an offline field app for building safety evaluation
 
 ## Context
 

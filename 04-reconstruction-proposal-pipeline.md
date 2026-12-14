@@ -1,4 +1,4 @@
-# 04 · Reconstruction proposal pipeline: sourced parameters to Excel, Word, Revit and Blender
+# 04 · Automated feasibility studies: zoning capacity analysis, development pro forma and reconstruction proposals
 
 ## Context
 
